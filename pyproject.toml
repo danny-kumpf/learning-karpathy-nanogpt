@@ -1,0 +1,20 @@
+[project]
+name = "nano-gpt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Danny Kumpf", email = "dskumpf@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "torch>=2.12.0",
+]
+
+[project.scripts]
+nano-gpt = "nano_gpt:main"
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
