@@ -6,7 +6,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 """
-This file is a slightly cleaned-up version of "notebook.ipynb".
+This file is a slightly cleaned-up version of "nano_gpt.ipynb".
 
 I've structured things to allow some easier experiments, like training
 many models of various sizes and comparing their validation loss.
